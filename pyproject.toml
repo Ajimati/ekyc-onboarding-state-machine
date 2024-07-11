@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ekyc-onboarding-state-machine"
+version = "0.1.0"
+description = "The usual identity verification journey (document, selfie, liveness, face match, screening) as a tested state machine with retries and manual review."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["ekyc", "kyc", "onboarding", "state-machine", "identity-verification", "liveness", "workflow"]
+
+[project.scripts]
+onboarding-fsm = "onboarding_fsm.__main__:main"
+
+[tool.setuptools]
+packages = ["onboarding_fsm"]
